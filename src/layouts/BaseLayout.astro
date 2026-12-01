@@ -4,7 +4,10 @@ import Footer from '../components/Footer.astro';
 import Loader from '../components/Loader.astro';
 import '../styles/global.scss';
 
-const { title = 'ROULLAND Thomas' } = Astro.props;
+const {
+  title = 'Thomas Roulland · Développeur full-stack freelance',
+  description = 'Thomas Roulland, développeur full-stack freelance : sites vitrine, one pages, sites WordPress, boutiques et applications Shopify, livrés clés en main.',
+} = Astro.props;
 ---
 
 <html lang="fr">
@@ -12,7 +15,11 @@ const { title = 'ROULLAND Thomas' } = Astro.props;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
-    <meta name="description" content="Portfolio de Thomas Roulland, développeur web spécialisé dans le frontend." />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
     <link rel="icon" href="/favicon-32x32.png" type="image/x-icon" />
   </head>
   <body class="no-scroll">

@@ -2,31 +2,27 @@
 import Layout from '../layouts/BaseLayout.astro';
 ---
 
-<Layout title="Accueil - Mon Portfolio">
+<Layout title="Thomas Roulland · Développeur full-stack freelance">
   <section class="entry base" id="entry">
     <div class="container">
       <div class="entry-content">
-        <h1 class="title"><span>FrontEND</span><span>Developer</span></h1>
+        <h1 class="title"><span>Full-stack</span><span>Developer</span></h1>
         <div class="text">
-          <p>Hey ! Moi c’est <strong>Thomas</strong>. Depuis plus de 3 ans, je transforme des idées en sites web fluides, animés et au style unique.</p> 
-          <p>Le front-end, c’est mon dada. Un site, c’est une expérience à vivre, pas juste un code à exécuter.</p>
+          <p>Hey ! Moi c’est <strong>Thomas</strong>, développeur full-stack freelance. Je crée des sites vitrine, des one pages et des boutiques en ligne sur <strong>WordPress</strong> et <strong>Shopify</strong>, livrés clés en main.</p>
+          <p>Un prix fixe annoncé avant de commencer, un seul interlocuteur du devis à la mise en ligne.</p>
         </div>
         <button>
-          <a href="mailto:roulland.thomass@gmail.com">On fait équipe ?</a>
+          <a href="mailto:roulland.thomass@gmail.com?subject=Demande%20de%20devis">Demander un devis</a>
         </button>
       </div>
       <div class="informations">
         <div class="item">
-          <span class="number">3+</span>
-          <p>D'expériences</p>
+          <span class="number">4+</span>
+          <p>Ans d'expérience</p>
         </div>
         <div class="item">
-          <span class="number">5+</span>
-          <p>Projets réalisés</p>
-        </div>
-        <div class="item">
-          <span class="number">656 +</span>
-          <p>commits / 2024</p>
+          <span class="number">10+</span>
+          <p>Sites livrés</p>
         </div>
       </div>
     </div>
@@ -39,12 +35,65 @@ import Layout from '../layouts/BaseLayout.astro';
       <div class="about-me">
         <p class="prenom">Thomas R.</p>
         <div class="description">
-          <p >Je suis développeur front-end, je fais passer les idées du concept à l’écran en créant des interfaces à la fois créatives, fluides et intuitives.</p>
-          <p>Curieux et polyvalent, j’aime m’adapter aux outils et aux enjeux de chaque projet pour livrer des solutions concrètes, durables et efficaces</p>
+          <p>Je suis développeur full-stack freelance. Je prends en charge votre site de la maquette à la mise en ligne : thème WordPress sur mesure, boutique Shopify ou WooCommerce, application Shopify ou one page codée à la main.</p>
+          <p>Curieux et polyvalent, j’aime m’adapter aux outils et aux enjeux de chaque projet pour livrer des solutions concrètes, durables et efficaces.</p>
         </div>
       </div>
     </div>
 
+  </section>
+
+  <section class="services base" id="services">
+    <div class="container">
+      <div class="titre-section">
+        <p>
+          <svg class="star" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" zoomAndPan="magnify" viewBox="0 0 375 374.999991" height="30" preserveAspectRatio="xMidYMid meet" version="1.0"><path fill="white" d="M 374.96875 187.484375 C 234.355469 213.371094 213.371094 234.355469 187.484375 374.96875 C 161.597656 234.355469 140.613281 213.371094 0 187.484375 C 140.613281 161.597656 161.597656 140.613281 187.484375 0 C 213.371094 140.613281 234.355469 161.597656 374.96875 187.484375 Z M 374.96875 187.484375 " fill-opacity="1" fill-rule="nonzero"/></svg>
+          CE QUE JE FAIS POUR VOUS
+        </p>
+      </div>
+      <div class="services-list">
+        <div class="service">
+          <h3>Site vitrine</h3>
+          <p>4 à 6 pages pour présenter votre activité et recevoir des demandes de devis.</p>
+          <ul>
+            <li>Design sur mesure, pensé pour le mobile</li>
+            <li>Formulaire de devis et référencement local</li>
+            <li>Vous modifiez vos contenus vous-même</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>One page</h3>
+          <p>Une page unique et rapide pour une offre, un lancement ou le lien de vos réseaux sociaux.</p>
+          <ul>
+            <li>Livrée en quelques jours</li>
+            <li>Formulaire de contact relié à vos outils</li>
+            <li>Optimisée pour la vitesse et le SEO</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Boutique en ligne</h3>
+          <p>Shopify ou WooCommerce : catalogue, paiement, livraison, une boutique prête à vendre.</p>
+          <ul>
+            <li>Thème personnalisé à votre image</li>
+            <li>Paiement, livraison, codes promo</li>
+            <li>Formation à la gestion quotidienne</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Apps & thèmes Shopify</h3>
+          <p>Applications Shopify sur mesure et développement de thèmes pour aller au-delà des apps existantes.</p>
+          <ul>
+            <li>Thèmes Liquid sur mesure ou basés sur Dawn</li>
+            <li>Applications privées ou publiques</li>
+            <li>Intégrations avec vos outils (API)</li>
+          </ul>
+        </div>
+      </div>
+      <p class="services-note">Dépannage, refonte ou migration WordPress : devis sur demande. Le prix est toujours fixé avant de commencer.</p>
+      <button>
+        <a href="mailto:roulland.thomass@gmail.com?subject=Demande%20de%20devis">Parlons de votre projet</a>
+      </button>
+    </div>
   </section>
 
   <section class="stacks base" id="stacks">
@@ -75,7 +124,8 @@ import Layout from '../layouts/BaseLayout.astro';
         <h3>BACKEND & CMS</h3>
         <div class="stack">
           <div><img class="logo-stack" src="https://cdn.simpleicons.org/wordpress" alt="wordpress" width="40px" height="40px"/> Wordpress</div>
-          <div><img class="logo-stack" src="https://cdn.simpleicons.org/shopify" alt="shopify" width="40px" height="40px"/> Shopify</div>
+          <div><img class="logo-stack" src="https://cdn.simpleicons.org/woocommerce" alt="WooCommerce" width="40px" height="40px"/> WooCommerce</div>
+          <div><img class="logo-stack" src="https://cdn.simpleicons.org/shopify" alt="shopify" width="40px" height="40px"/> Shopify & apps</div>
           <div><img class="logo-stack" src="https://cdn.simpleicons.org/php" alt="PHP" width="40px" height="40px"/> PHP</div>
           <div><img class="logo-stack" src="https://cdn.simpleicons.org/laravel" alt="Laravel" width="40px" height="40px"/> Laravel</div>
           <div><img class="logo-stack" src="https://cdn.simpleicons.org/strapi" alt="Strapi  " width="40px" height="40px"/> Strapi</div>
@@ -111,7 +161,18 @@ import Layout from '../layouts/BaseLayout.astro';
           <svg class="star" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" zoomAndPan="magnify" viewBox="0 0 375 374.999991" height="30" preserveAspectRatio="xMidYMid meet" version="1.0"><path fill="white" d="M 374.96875 187.484375 C 234.355469 213.371094 213.371094 234.355469 187.484375 374.96875 C 161.597656 234.355469 140.613281 213.371094 0 187.484375 C 140.613281 161.597656 161.597656 140.613281 187.484375 0 C 213.371094 140.613281 234.355469 161.597656 374.96875 187.484375 Z M 374.96875 187.484375 " fill-opacity="1" fill-rule="nonzero"/></svg>
           MON EXPERIENCE
         </p>
-      </div>      
+      </div>
+      <div class="experience">
+        <p class="entreprise">FREELANCE</p>
+        <p class="poste">Développeur Full stack</p>
+        <p class="date">2025 - Aujourd'hui</p>
+        <ul class="description">
+          <li>Sites WordPress sur mesure pour Wirquin, E-testing et Care Pays de la Loire (thème, blocs Gutenberg, catalogue)</li>
+          <li>Boutique WooCommerce pour Dolita Bijoux (paiement Stripe, cartes cadeaux, liste de souhaits)</li>
+          <li>Boutiques et applications Shopify</li>
+          <li>SEO, performance, mise en ligne et maintenance</li>
+        </ul>
+      </div>
       <div class="experience">
         <p class="entreprise">WESIGN</p>
         <p class="poste">Développeur Frontend</p>
@@ -157,54 +218,108 @@ import Layout from '../layouts/BaseLayout.astro';
       <div class="titre-section">
         <p>
           <svg class="star" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" zoomAndPan="magnify" viewBox="0 0 375 374.999991" height="30" preserveAspectRatio="xMidYMid meet" version="1.0"><path fill="white" d="M 374.96875 187.484375 C 234.355469 213.371094 213.371094 234.355469 187.484375 374.96875 C 161.597656 234.355469 140.613281 213.371094 0 187.484375 C 140.613281 161.597656 161.597656 140.613281 187.484375 0 C 213.371094 140.613281 234.355469 161.597656 374.96875 187.484375 Z M 374.96875 187.484375 " fill-opacity="1" fill-rule="nonzero"/></svg>
-          MES PROJETS PERSO/PROFESSIONNELS
+          MES RÉALISATIONS
         </p>
       </div>      
       <div class="listing-projets">
         <div class="projet">
           <p class="number">_01.</p>
           <div class="content">
-             <a href="/projets/taimi" class="nom-projet">Taimi / Padel</a>
-              <div class="stacks">
-                <span>Laravel</span>
-                <span>Blade</span>
-                <span>API</span>
-                <span>Tailwind</span>
-                <span>SCSS</span>
+            <a href="/projets/wirquin" class="nom-projet">Wirquin</a>
+            <div class="stacks">
+              <span>Freelance</span>
+              <span>Wordpress</span>
+              <span>Blocs Gutenberg</span>
+              <span>Catalogue produits</span>
+              <span>SCSS</span>
             </div>
           </div>
-          <img src="/taimi.png" alt="Taimi" loading="lazy">
+          <img src="/img/wirquin-mobile.jpg" alt="Wirquin" loading="lazy">
         </div>
-         <div class="projet">
+        <div class="projet">
           <p class="number">_02.</p>
           <div class="content">
-            <a href="/projets/astroCrud" class="nom-projet">CRUD Champions</a>
+            <a href="/projets/eTesting" class="nom-projet">E-testing</a>
             <div class="stacks">
-              <span>Astro</span>
-              <span>Strapi</span>
-              <span>TypeScript</span>
-              <span>Tailwind</span>
-              <span>Node</span>
+              <span>Freelance</span>
+              <span>Wordpress</span>
+              <span>ElasticPress</span>
+              <span>Gravity Forms</span>
+              <span>SCSS</span>
             </div>
           </div>
-          <img src="/champ-preview.png" alt="crud" loading="lazy">
+          <img src="/img/etesting-mobile.jpg" alt="E-testing" loading="lazy">
         </div>
         <div class="projet">
           <p class="number">_03.</p>
           <div class="content">
-            <a href="/projets/techDebt" class="nom-projet">Tech Debt Checker</a>
+            <a href="/projets/carePaysDeLaLoire" class="nom-projet">Care Pays de la Loire</a>
             <div class="stacks">
-              <span>Plugin Wordpress</span>
-              <span>PHP</span>
-              <span>Node.js & npm</span>
-              <span>JS / JQUERY</span>
-              <span>SCSS</span>
+              <span>Freelance</span>
+              <span>Wordpress</span>
+              <span>Blocs Gutenberg</span>
+              <span>Accessibilité</span>
             </div>
           </div>
-          <img src="/tech2.png" alt="techdebt" loading="lazy">
+          <img src="/img/care-mobile.jpg" alt="Care Pays de la Loire" loading="lazy">
         </div>
         <div class="projet">
           <p class="number">_04.</p>
+          <div class="content">
+            <a href="/projets/dolitaBijoux" class="nom-projet">Dolita Bijoux</a>
+            <div class="stacks">
+              <span>Freelance</span>
+              <span>WooCommerce</span>
+              <span>Stripe</span>
+              <span>Wordpress</span>
+            </div>
+          </div>
+          <img src="/img/dolita-mobile.jpg" alt="Dolita Bijoux" loading="lazy">
+        </div>
+        <div class="projet">
+          <p class="number">_05.</p>
+          <div class="content">
+            <a href="/projets/praticima" class="nom-projet">Praticima</a>
+            <div class="stacks">
+              <span>Wordpress</span>
+              <span>WooCommerce catalogue</span>
+              <span>Twig</span>
+              <span>ACF</span>
+              <span>SCSS</span>
+            </div>
+          </div>
+          <img src="/img/praticima-mobile.jpg" alt="Praticima" loading="lazy">
+        </div>
+        <div class="projet">
+          <p class="number">_06.</p>
+          <div class="content">
+            <a href="/projets/normandieChallenge" class="nom-projet">Normandie Challenge</a>
+            <div class="stacks">
+              <span>Wordpress</span>
+              <span>Twig</span>
+              <span>ACF</span>
+              <span>GSAP</span>
+              <span>SCSS</span>
+            </div>
+          </div>
+          <img src="/img/normandie-mobile.jpg" alt="Normandie Challenge" loading="lazy">
+        </div>
+        <div class="projet">
+          <p class="number">_07.</p>
+          <div class="content">
+            <a href="/projets/byronParfums" class="nom-projet">Byron</a>
+            <div class="stacks">
+              <span>Wordpress</span>
+              <span>Twig</span>
+              <span>PHP</span>
+              <span>JS / BARBA.JS</span>
+              <span>SCSS</span>
+            </div>
+          </div>
+          <img src="/byron3.png" alt="byron" loading="lazy">
+        </div>
+        <div class="projet">
+          <p class="number">_08.</p>
           <div class="content"> 
              <a href="/projets/leratLocation" class="nom-projet">Lerat Location </a>
             <div class="stacks">
@@ -218,21 +333,7 @@ import Layout from '../layouts/BaseLayout.astro';
           <img src="/lerat3.png" alt="Lerat Location" loading="lazy">
         </div>
         <div class="projet">
-          <p class="number">_05.</p>
-          <div class="content">
-            <a href="/projets/byron" class="nom-projet">Byron</a>
-            <div class="stacks">
-              <span>Wordpress</span>
-              <span>Twig</span>
-              <span>PHP</span>
-              <span>JS / BARBA.JS</span>
-              <span>SCSS</span>
-            </div>
-          </div>
-          <img src="/byron3.png" alt="byron" loading="lazy">
-        </div>
-         <div class="projet">
-          <p class="number">_06.</p>
+          <p class="number">_09.</p>
           <div class="content">
             <a href="/projets/villaVictoria" class="nom-projet">Villa Victoria</a>
             <div class="stacks">
@@ -242,7 +343,7 @@ import Layout from '../layouts/BaseLayout.astro';
               <span>JS</span>
             </div>
           </div>
-          <img src="/vv.png" alt="byron" loading="lazy">
+          <img src="/vv.png" alt="Villa Victoria" loading="lazy">
         </div>
       </div>
     </div>
