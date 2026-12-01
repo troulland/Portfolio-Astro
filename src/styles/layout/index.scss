@@ -1,22 +1,29 @@
 @use '../generic/variables.scss' as *;
 
+// Anchored to the bottom of the screen and written vertically, so it can never run below the viewport
 .mail {
     position: fixed;
     left: 15px;
-    top: 75vh;
-    transform: rotate(90deg);
-    transform-origin: left bottom;      
+    bottom: max(40px, 8vh);
+    writing-mode: vertical-rl;
+    z-index: 2;
     a {
         text-decoration: none;
         color: #b5b5b5;
-    }        
+        transition: color .2s ease;
+        &:hover {
+            color: $primary-color;
+        }
+    }
 }
 section {
     padding-bottom: 250px;
 }
+// Hero = exactly one screen (no extra bottom padding), grows only if the content needs it
 section.entry {
-    height: 100vh;
-    max-height: 100vh;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding-bottom: 0;
     position: relative;
     .container {
         display: flex;
@@ -54,7 +61,7 @@ section.entry {
         .informations {
             position: absolute;
             right: 50px;
-            bottom: 25vh;
+            bottom: max(40px, 8vh);
             display: flex;
             flex-direction: column;
             gap: 2rem;
@@ -391,16 +398,6 @@ footer {
     
 }
 @media screen and (max-width: 1450px) {
-    .mail {
-        top: 60vh;
-    }
-    section.entry {
-        .container {    
-            .informations {
-                bottom: 40vh;
-            }
-        }
-    }
     section.about  {
         h2 {
             font-size: 2.5rem;
@@ -436,15 +433,8 @@ footer {
     section {
         padding-bottom: 150px;
     }
-    .mail {
-        top: 70vh;
-    }
     section.entry {
-        .container {    
-            .informations {
-                bottom: 20vh;
-            }
-        }
+        padding-bottom: 0;
     }
     section.about  {
         h2 {
@@ -593,6 +583,41 @@ footer {
     footer a {
         font-size: 1.5rem;
     }
+    .mail {
+        display: none;
+    }
+}
+
+// Short screens (small laptops, phones held sideways): numbers go back into the flow under the text
+@media screen and (max-height: 700px) and (min-width: 577px) {
+    section.entry {
+        padding-block: 80px 40px;
+        .container {
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            .entry-content {
+                .title {
+                    font-size: 4rem;
+                    margin-bottom: 24px;
+                }
+                .text {
+                    margin-bottom: 24px;
+                }
+            }
+            .informations {
+                position: static;
+                flex-direction: row;
+                gap: 3rem;
+                margin-top: 1.5rem;
+                .item {
+                    align-items: flex-start;
+                }
+            }
+        }
+    }
+}
+@media screen and (max-height: 520px) {
     .mail {
         display: none;
     }
